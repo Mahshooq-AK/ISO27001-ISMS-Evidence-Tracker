@@ -1,0 +1,5 @@
+ControlID,Theme,ControlTitle,Applicable,Justification,Owner,Status,EvidenceLocation,LastReviewed,NextReview
+A.5.1,Organizational,Example control one,Yes,,IT Manager,Implemented,Policies/InfoSec-Policy-v2.pdf,2026-01-15,2027-01-15
+A.6.3,People,Example control two,Yes,,HR Lead,InProgress,,2026-02-01,2026-05-01
+A.7.4,Physical,Example control three,No,,,NotApplicable,,,
+A.8.7,Technological,Example control four,Yes,,,Implemented,,2025-06-01,2026-06-01
