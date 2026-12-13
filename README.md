@@ -1,5 +1,7 @@
 # ISO 27001 ISMS Evidence Tracker
 
+> **New to this?** Read the [step-by-step PDF guide](ISO27001-ISMS-Evidence-Tracker-Guide.pdf). It is written for beginners.
+
 A small, plain-CSV toolkit for tracking Annex A (2022) controls, owners and evidence locations, with a script that reports progress and gaps before an audit.
 
 ## What it does
